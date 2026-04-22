@@ -1,0 +1,162 @@
+# depslib dependency file v1.0
+1751269059 source:c:\users\ibrab\desktop\hotelmanagementsystem\main.cpp
+	"hotel.h"
+	"sorting.h"
+	"searching.h"
+	<iostream>
+	<vector>
+
+1751266662 c:\users\ibrab\desktop\hotelmanagementsystem\hotel.h
+	<string>
+	<vector>
+
+1751267195 source:c:\users\ibrab\desktop\hotelmanagementsystem\hotel.cpp
+	"hotel.h"
+	<iostream>
+	<iomanip>
+
+1751268072 c:\users\ibrab\desktop\hotelmanagementsystem\sorting.h
+	<vector>
+	"hotel.h"
+
+1751268290 source:c:\users\ibrab\desktop\hotelmanagementsystem\sorting.cpp
+	"sorting.h"
+	"hotel.h"
+	<iostream>
+	<iomanip>
+
+1751269059 c:\users\ibrab\desktop\hotelmanagementsystem\searching.h
+	<vector>
+	<string>
+	"hotel.h"
+
+1751269059 source:c:\users\ibrab\desktop\hotelmanagementsystem\searching.cpp
+	"searching.h"
+	"hotel.h"
+	<iostream>
+	<algorithm>
+
+1751269591 source:c:\users\ibrab\desktop\hotelmanagementsystem\optimization.cpp
+	"optimization.h"
+	"hotel.h"
+	<iostream>
+	<vector>
+
+1751269591 c:\users\ibrab\desktop\hotelmanagementsystem\optimization.h
+	<vector>
+	"hotel.h"
+
+1751267195 source:c:\users\user\downloads\hotelmanagementsystem\hotelmanagementsystem\hotel.cpp
+	"hotel.h"
+	<iostream>
+	<iomanip>
+
+1751266662 c:\users\user\downloads\hotelmanagementsystem\hotelmanagementsystem\hotel.h
+	<string>
+	<vector>
+
+1751259187 source:c:\users\user\downloads\hotelmanagementsystem\hotelmanagementsystem\main.cpp
+	"hotel.h"
+	"sorting.h"
+	"searching.h"
+	"optimization.h"
+	"graph.h"
+	<iostream>
+	<vector>
+
+1751268072 c:\users\user\downloads\hotelmanagementsystem\hotelmanagementsystem\sorting.h
+	<vector>
+	"hotel.h"
+
+1751269059 c:\users\user\downloads\hotelmanagementsystem\hotelmanagementsystem\searching.h
+	<vector>
+	<string>
+	"hotel.h"
+
+1751269591 c:\users\user\downloads\hotelmanagementsystem\hotelmanagementsystem\optimization.h
+	<vector>
+	"hotel.h"
+
+1751269591 source:c:\users\user\downloads\hotelmanagementsystem\hotelmanagementsystem\optimization.cpp
+	"optimization.h"
+	"hotel.h"
+	<iostream>
+	<vector>
+
+1751269059 source:c:\users\user\downloads\hotelmanagementsystem\hotelmanagementsystem\searching.cpp
+	"searching.h"
+	"hotel.h"
+	<iostream>
+	<algorithm>
+
+1751268290 source:c:\users\user\downloads\hotelmanagementsystem\hotelmanagementsystem\sorting.cpp
+	"sorting.h"
+	"hotel.h"
+	<iostream>
+	<iomanip>
+
+1751259944 c:\users\user\downloads\hotelmanagementsystem\hotelmanagementsystem\graph.h
+	<iostream>
+	<map>
+	<vector>
+	<string>
+	<climits>
+	<algorithm>
+
+1751795003 source:c:\users\asus\documents\hotelmanagementsystem\hotelmanagementsystem\hotel.cpp
+	"hotel.h"
+	<iostream>
+	<iomanip>
+
+1751795003 c:\users\asus\documents\hotelmanagementsystem\hotelmanagementsystem\hotel.h
+	<string>
+	<vector>
+
+1751795003 source:c:\users\asus\documents\hotelmanagementsystem\hotelmanagementsystem\main.cpp
+	"hotel.h"
+	"sorting.h"
+	"searching.h"
+	"optimization.h"
+	"graph.h"
+	<iostream>
+	<vector>
+
+1751795604 c:\users\asus\documents\hotelmanagementsystem\hotelmanagementsystem\sorting.h
+	<vector>
+	"hotel.h"
+
+1751795003 c:\users\asus\documents\hotelmanagementsystem\hotelmanagementsystem\searching.h
+	<vector>
+	<string>
+	"hotel.h"
+
+1751795003 c:\users\asus\documents\hotelmanagementsystem\hotelmanagementsystem\optimization.h
+	<vector>
+	"hotel.h"
+
+1751795003 c:\users\asus\documents\hotelmanagementsystem\hotelmanagementsystem\graph.h
+	<iostream>
+	<map>
+	<vector>
+	<string>
+	<climits>
+	<algorithm>
+
+1751795003 source:c:\users\asus\documents\hotelmanagementsystem\hotelmanagementsystem\optimization.cpp
+	"optimization.h"
+	"hotel.h"
+	<iostream>
+	<vector>
+
+1751795003 source:c:\users\asus\documents\hotelmanagementsystem\hotelmanagementsystem\searching.cpp
+	"searching.h"
+	"hotel.h"
+	<iostream>
+	<algorithm>
+
+1751796058 source:c:\users\asus\documents\hotelmanagementsystem\hotelmanagementsystem\sorting.cpp
+	"sorting.h"
+	"hotel.h"
+	<iostream>
+	<iomanip>
+
